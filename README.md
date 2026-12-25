@@ -21,4 +21,4 @@ sitemap.xml       single-page sitemap with the Arabic alternate
 
 ## Deploy
 
-Static site. Any static host serves it; production runs on Vercel behind youssef-ramy.codak.agency.
+Static site. Any static host serves it; production runs on Vercel behind youssef-ramy.codak.agency. Every push to `main` deploys automatically.
